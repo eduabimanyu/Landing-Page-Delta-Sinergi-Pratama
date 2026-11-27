@@ -1,0 +1,6 @@
+{
+  "name": "Delta Sinergi Pratama — Konsultan Perizinan Air Tanah (SIPA/IPAT)",
+  "description": "Platform konsultasi online, kalkulator estimasi biaya, dan integrasi dokumen otomatis perizinan pengusahaan air tanah (SIPA/IPAT) oleh CV. Delta Sinergi Pratama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
